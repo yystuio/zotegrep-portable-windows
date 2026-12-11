@@ -1,0 +1,11 @@
+_build/
+dist/
+build/
+*.spec
+data/
+*.zip
+config.json
+search.db
+pdfs/
+__pycache__/
+*.pyc
